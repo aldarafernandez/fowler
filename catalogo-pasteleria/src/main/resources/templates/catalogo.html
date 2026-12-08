@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pastelería Rivas</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+            background-color: #fff8ed;
+            color: #59413c;
+        }
+
+        .contenedor {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        h1 {
+            color: #a65d70;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #927d75;
+            font-size: 17px;
+        }
+
+        .catalogo {
+            background-color: white;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 4px 15px rgba(120, 90, 70, 0.10);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: #f8dce2;
+            color: #854d5c;
+            padding: 16px;
+            font-size: 18px;
+            text-align: left;
+        }
+
+        th:first-child {
+            border-radius: 10px 0 0 0;
+        }
+
+        th:last-child {
+            border-radius: 0 10px 0 0;
+            text-align: right;
+        }
+
+        td {
+            padding: 15px 16px;
+            border-bottom: 1px solid #f1e7df;
+            font-size: 16px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #fffaf5;
+        }
+
+        tbody tr:hover {
+            background-color: #fff0e8;
+        }
+
+        td:last-child {
+            text-align: right;
+            color: #7295a5;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #a68d83;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 27px;
+            }
+
+            .catalogo {
+                padding: 12px;
+            }
+
+            td, th {
+                padding: 12px 8px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <header>
+            <h1>🧁 Pastelería Rivas 🧁</h1>
+            <p>Pequeños caprichos para grandes momentos</p>
+        </header>
+
+        <div class="catalogo">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr th:each="producto : ${productos}">
+                        <td th:text="${producto.nombre}"></td>
+                        <td th:text="${#numbers.formatDecimal(producto.precio, 1, 2)} + ' €'"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <footer>
+            <p>📍 Calle Falsa 123 (Madrid)</p>
+            <p>© 2026 Pastelería Rivas</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
