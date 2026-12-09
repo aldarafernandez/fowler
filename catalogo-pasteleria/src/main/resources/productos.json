@@ -1,0 +1,130 @@
+[
+    {
+        "nombre": "Croissant",
+        "precio": 1.50,
+        "categoria": {
+            "codigo": 1,
+            "nombre": "Bollería"
+        }
+    },
+    {
+        "nombre": "Napolitana de chocolate",
+        "precio": 2.00,
+        "categoria": {
+            "codigo": 1,
+            "nombre": "Bollería"
+        }
+    },
+    {
+        "nombre": "Palmera de chocolate",
+        "precio": 2.50,
+        "categoria": {
+            "codigo": 1,
+            "nombre": "Bollería"
+        }
+    },
+    {
+        "nombre": "Donut",
+        "precio": 1.80,
+        "categoria": {
+            "codigo": 1,
+            "nombre": "Bollería"
+        }
+    },
+    {
+        "nombre": "Tarta de queso",
+        "precio": 18.00,
+        "categoria": {
+            "codigo": 2,
+            "nombre": "Tartas"
+        }
+    },
+    {
+        "nombre": "Tarta de chocolate",
+        "precio": 20.00,
+        "categoria": {
+            "codigo": 2,
+            "nombre": "Tartas"
+        }
+    },
+    {
+        "nombre": "Tarta de manzana",
+        "precio": 16.00,
+        "categoria": {
+            "codigo": 2,
+            "nombre": "Tartas"
+        }
+    },
+    {
+        "nombre": "Milhojas",
+        "precio": 3.50,
+        "categoria": {
+            "codigo": 3,
+            "nombre": "Pasteles"
+        }
+    },
+    {
+        "nombre": "Tiramisú",
+        "precio": 4.00,
+        "categoria": {
+            "codigo": 3,
+            "nombre": "Pasteles"
+        }
+    },
+    {
+        "nombre": "Carolina",
+        "precio": 3.00,
+        "categoria": {
+            "codigo": 3,
+            "nombre": "Pasteles"
+        }
+    },
+    {
+        "nombre": "Cookie de chocolate",
+        "precio": 2.00,
+        "categoria": {
+            "codigo": 4,
+            "nombre": "Galletas"
+        }
+    },
+    {
+        "nombre": "Galleta de mantequilla",
+        "precio": 1.20,
+        "categoria": {
+            "codigo": 4,
+            "nombre": "Galletas"
+        }
+    },
+    {
+        "nombre": "Macaron",
+        "precio": 1.80,
+        "categoria": {
+            "codigo": 4,
+            "nombre": "Galletas"
+        }
+    },
+    {
+        "nombre": "Barra de pan",
+        "precio": 1.10,
+        "categoria": {
+            "codigo": 5,
+            "nombre": "Panadería"
+        }
+    },
+    {
+        "nombre": "Baguette",
+        "precio": 1.30,
+        "categoria": {
+            "codigo": 5,
+            "nombre": "Panadería"
+        }
+    },
+    {
+        "nombre": "Pan integral",
+        "precio": 2.00,
+        "categoria": {
+            "codigo": 5,
+            "nombre": "Panadería"
+        }
+    }
+]

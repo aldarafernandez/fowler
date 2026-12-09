@@ -6,6 +6,9 @@ public class Producto {
     private double precio;
     private Categoria categoria;
 
+    public Producto() {
+    }
+
     public Producto(String nombre, double precio, Categoria categoria) {
         this.nombre = nombre;
         this.precio = precio;
