@@ -2,17 +2,25 @@ package com.pasteleria.catalogo;
 
 public class Producto {
 
+    private Long id;
     private String nombre;
     private double precio;
     private Categoria categoria;
+    private String descripcion;
 
     public Producto() {
     }
 
-    public Producto(String nombre, double precio, Categoria categoria) {
+    public Producto(Long id, String nombre, double precio, Categoria categoria, String descripcion) {
+        this.id = id;
         this.nombre = nombre;
         this.precio = precio;
         this.categoria = categoria;
+        this.descripcion = descripcion;
+    }
+
+    public Long getId() {
+        return id;
     }
 
     public String getNombre() {
@@ -25,5 +33,9 @@ public class Producto {
 
     public Categoria getCategoria() {
         return categoria;
+    }
+
+    public String getDescripcion() {
+        return descripcion;
     }
 }
