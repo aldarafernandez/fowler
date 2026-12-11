@@ -8,6 +8,7 @@
 
     <title>Pastelería Rivas</title>
 
+    <link rel="icon" href="data:,">
     <style>
         body {
             margin: 0;
@@ -94,6 +95,16 @@
             font-size: 14px;
         }
 
+        a {
+            color: #52734d;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #344e32;
+            text-decoration: underline;
+        }
+
         @media (max-width: 600px) {
             h1 {
                 font-size: 27px;
@@ -131,13 +142,17 @@
                 </thead>
 
                 <tbody>
-                    <tr th:each="producto : ${productos}">
-                        <td th:text="${producto.nombre}"></td>
-                        <td th:text="${#numbers.formatDecimal(producto.precio, 1, 2)} + ' €'"></td>
-                    </tr>
+                        <tr th:each="producto : ${productos}">
+                            <td>
+                                <a th:href="@{/productos/{id}(id=${producto.id})}"
+                                th:text="${producto.nombre}">
+                                </a>
+                            </td>
+                            <td th:text="${#numbers.formatDecimal(producto.precio, 1, 2)} + ' €'"></td>
+                        </tr>
+                    </a>
                 </tbody>
             </table>
-
         </div>
 
         <footer>

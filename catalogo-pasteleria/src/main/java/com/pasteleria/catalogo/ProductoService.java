@@ -5,6 +5,7 @@ import java.io.InputStream;
 import java.util.Arrays;
 import java.util.Comparator;
 import java.util.List;
+import java.util.Objects;
 
 import org.springframework.stereotype.Service;
 
@@ -24,5 +25,17 @@ public class ProductoService {
                 mapper.readValue(is, Producto[].class))
                 .sorted(Comparator.comparing(Producto::getNombre))
                 .toList();
+    }
+
+    public Producto detalleProducto(Long id) throws IOException {
+
+        InputStream is = getClass()
+                .getResourceAsStream("/productos.json");
+
+        return Arrays.stream(
+            mapper.readValue(is, Producto[].class))
+            .filter(p -> id.equals(p.getId()))
+            .findFirst()
+            .orElse(null);
     }
 }

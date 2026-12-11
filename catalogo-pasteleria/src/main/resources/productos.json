@@ -1,130 +1,162 @@
 [
     {
+        "id": 1,
         "nombre": "Croissant",
         "precio": 1.50,
         "categoria": {
             "codigo": 1,
             "nombre": "Bollería"
-        }
+        },
+        "descripcion": "Croissant artesanal de mantequilla, crujiente por fuera y suave y esponjoso por dentro. Ideal para acompañar un café."
     },
     {
+        "id": 2,
         "nombre": "Napolitana de chocolate",
         "precio": 2.00,
         "categoria": {
             "codigo": 1,
             "nombre": "Bollería"
-        }
+        },
+        "descripcion": "Masa hojaldrada de mantequilla con un delicioso relleno de chocolate y un exterior dorado y crujiente."
     },
     {
+        "id": 3,
         "nombre": "Palmera de chocolate",
         "precio": 2.50,
         "categoria": {
             "codigo": 1,
             "nombre": "Bollería"
-        }
+        },
+        "descripcion": "Hojaldre caramelizado en forma de corazón, cubierto con una capa de chocolate."
     },
     {
+        "id": 4,
         "nombre": "Donut",
         "precio": 1.80,
         "categoria": {
             "codigo": 1,
             "nombre": "Bollería"
-        }
+        },
+        "descripcion": "Rosquilla de masa tierna y esponjosa, frita y cubierta con un ligero glaseado de azúcar."
     },
     {
+        "id": 5,
         "nombre": "Tarta de queso",
         "precio": 18.00,
         "categoria": {
             "codigo": 2,
             "nombre": "Tartas"
-        }
+        },
+        "descripcion": "Tarta de queso al horno de textura cremosa, con base de galleta y un delicado sabor a vainilla."
     },
     {
+        "id": 6,
         "nombre": "Tarta de chocolate",
         "precio": 20.00,
         "categoria": {
             "codigo": 2,
             "nombre": "Tartas"
-        }
+        },
+        "descripcion": "Tarta de bizcocho de cacao con capas de crema de chocolate y una cobertura de ganache."
     },
     {
+        "id": 7,
         "nombre": "Tarta de manzana",
         "precio": 16.00,
         "categoria": {
             "codigo": 2,
             "nombre": "Tartas"
-        }
+        },
+        "descripcion": "Tarta de masa quebrada con manzanas laminadas, crema pastelera y un toque de canela."
     },
     {
+        "id": 8,
         "nombre": "Milhojas",
         "precio": 3.50,
         "categoria": {
             "codigo": 3,
             "nombre": "Pasteles"
-        }
+        },
+        "descripcion": "Capas de hojaldre crujiente alternadas con suave crema pastelera y decoradas con azúcar glas."
     },
     {
+        "id": 9,
         "nombre": "Tiramisú",
         "precio": 4.00,
         "categoria": {
             "codigo": 3,
             "nombre": "Pasteles"
-        }
+        },
+        "descripcion": "Postre italiano de bizcochos bañados en café, crema de mascarpone y cacao espolvoreado."
     },
     {
+        "id": 10,
         "nombre": "Carolina",
         "precio": 3.00,
         "categoria": {
             "codigo": 3,
             "nombre": "Pasteles"
-        }
+        },
+        "descripcion": "Pastel típico de Bilbao con base de hojaldre y crema, coronado por un cono de merengue decorado con chocolate y yema."
     },
     {
+        "id": 11,
         "nombre": "Cookie de chocolate",
         "precio": 2.00,
         "categoria": {
             "codigo": 4,
             "nombre": "Galletas"
-        }
+        },
+        "descripcion": "Galleta de textura crujiente en los bordes y tierna en el centro, con abundantes trozos de chocolate."
     },
     {
+        "id": 12,
         "nombre": "Galleta de mantequilla",
         "precio": 1.20,
         "categoria": {
             "codigo": 4,
             "nombre": "Galletas"
-        }
+        },
+        "descripcion": "Galleta clásica de mantequilla, de textura delicada y quebradiza, con un suave aroma a vainilla."
     },
     {
+        "id": 13,
         "nombre": "Macaron",
         "precio": 1.80,
         "categoria": {
             "codigo": 4,
             "nombre": "Galletas"
-        }
+        },
+        "descripcion": "Pequeña galleta francesa de almendra, crujiente por fuera y tierna por dentro, con relleno de crema de vainilla."
     },
     {
+        "id": 14,
         "nombre": "Barra de pan",
         "precio": 1.10,
         "categoria": {
             "codigo": 5,
             "nombre": "Panadería"
-        }
+        },
+        "descripcion": "Pan tradicional de corteza dorada y crujiente con una miga ligera, ideal para acompañar cualquier comida."
     },
     {
+        "id": 15,
         "nombre": "Baguette",
         "precio": 1.30,
         "categoria": {
             "codigo": 5,
             "nombre": "Panadería"
-        }
+        },
+        "descripcion": "Pan de estilo francés, de forma alargada, corteza fina y crujiente y miga de alveolos irregulares."
     },
     {
+        "id": 16,
         "nombre": "Pan integral",
         "precio": 2.00,
         "categoria": {
             "codigo": 5,
             "nombre": "Panadería"
-        }
+        },
+        "descripcion": "Pan elaborado con harina integral de trigo, de miga consistente y sabor a cereal."
     }
 ]
