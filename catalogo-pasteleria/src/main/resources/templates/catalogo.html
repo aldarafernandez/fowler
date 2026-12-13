@@ -172,7 +172,8 @@
                                      th:if="${producto.imagen != null}"
                                      th:src="@{'/images/' + ${producto.imagen}}"
                                      th:alt="${producto.nombre}" />
-                                <span th:text="${producto.nombre}"></span>
+                                <a th:href="@{/productos/{id}(id=${producto.id})}"
+                                th:text="${producto.nombre}">
                             </div>
                         </td>
                         <td th:text="${#numbers.formatDecimal(producto.precio, 1, 2)} + ' €'"></td>
