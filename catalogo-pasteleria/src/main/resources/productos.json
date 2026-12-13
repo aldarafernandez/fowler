@@ -3,6 +3,7 @@
         "id": 1,
         "nombre": "Croissant",
         "precio": 1.50,
+        "imagen": "croissant.jpg",
         "categoria": {
             "codigo": 1,
             "nombre": "Bollería"
@@ -13,6 +14,7 @@
         "id": 2,
         "nombre": "Napolitana de chocolate",
         "precio": 2.00,
+        "imagen": "napolitana.jpg",
         "categoria": {
             "codigo": 1,
             "nombre": "Bollería"
@@ -23,6 +25,7 @@
         "id": 3,
         "nombre": "Palmera de chocolate",
         "precio": 2.50,
+        "imagen": "palmera.jpg",
         "categoria": {
             "codigo": 1,
             "nombre": "Bollería"
@@ -33,6 +36,7 @@
         "id": 4,
         "nombre": "Donut",
         "precio": 1.80,
+        "imagen": "donut.jpg",
         "categoria": {
             "codigo": 1,
             "nombre": "Bollería"
@@ -43,6 +47,7 @@
         "id": 5,
         "nombre": "Tarta de queso",
         "precio": 18.00,
+        "imagen": "tartaqueso.jpg",
         "categoria": {
             "codigo": 2,
             "nombre": "Tartas"
@@ -53,6 +58,7 @@
         "id": 6,
         "nombre": "Tarta de chocolate",
         "precio": 20.00,
+        "imagen": "tartachocolate.jpg",
         "categoria": {
             "codigo": 2,
             "nombre": "Tartas"
@@ -63,6 +69,7 @@
         "id": 7,
         "nombre": "Tarta de manzana",
         "precio": 16.00,
+        "imagen": "tartamanzana.jpg",
         "categoria": {
             "codigo": 2,
             "nombre": "Tartas"
@@ -73,6 +80,7 @@
         "id": 8,
         "nombre": "Milhojas",
         "precio": 3.50,
+        "imagen": "milhojas.jpg",
         "categoria": {
             "codigo": 3,
             "nombre": "Pasteles"
@@ -83,6 +91,7 @@
         "id": 9,
         "nombre": "Tiramisú",
         "precio": 4.00,
+        "imagen": "tiramisu.jpg",
         "categoria": {
             "codigo": 3,
             "nombre": "Pasteles"
@@ -93,6 +102,7 @@
         "id": 10,
         "nombre": "Carolina",
         "precio": 3.00,
+        "imagen": "carolina.jpg",
         "categoria": {
             "codigo": 3,
             "nombre": "Pasteles"
@@ -103,6 +113,7 @@
         "id": 11,
         "nombre": "Cookie de chocolate",
         "precio": 2.00,
+        "imagen": "cookie.jpg",
         "categoria": {
             "codigo": 4,
             "nombre": "Galletas"
@@ -113,6 +124,7 @@
         "id": 12,
         "nombre": "Galleta de mantequilla",
         "precio": 1.20,
+        "imagen": "galleta.jpg",
         "categoria": {
             "codigo": 4,
             "nombre": "Galletas"
@@ -123,6 +135,7 @@
         "id": 13,
         "nombre": "Macaron",
         "precio": 1.80,
+        "imagen": "macaron.jpg",
         "categoria": {
             "codigo": 4,
             "nombre": "Galletas"
@@ -133,6 +146,7 @@
         "id": 14,
         "nombre": "Barra de pan",
         "precio": 1.10,
+        "imagen": "barrapan.jpg",
         "categoria": {
             "codigo": 5,
             "nombre": "Panadería"
@@ -143,6 +157,7 @@
         "id": 15,
         "nombre": "Baguette",
         "precio": 1.30,
+        "imagen": "baguette.jpg",
         "categoria": {
             "codigo": 5,
             "nombre": "Panadería"
@@ -153,6 +168,7 @@
         "id": 16,
         "nombre": "Pan integral",
         "precio": 2.00,
+        "imagen": "integral.jpg",
         "categoria": {
             "codigo": 5,
             "nombre": "Panadería"
