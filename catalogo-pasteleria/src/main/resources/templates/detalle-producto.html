@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${producto.nombre}"></title>
+    <link rel="icon" href="data:,">
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+            background-color: #fff8ed;
+            color: #59413c;
+        }
+
+        .contenedor {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .volver {
+            display: inline-block;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .producto {
+            display: flex;
+            gap: 30px;
+            margin-top: 25px;
+            padding: 30px;
+            background-color: white;
+            border: 1px solid #e5e0da;
+            border-radius: 12px;
+        }
+
+        .informacion {
+            flex: 1;
+        }
+
+        .categoria {
+            text-transform: uppercase;
+            font-size: 12px;
+            color: #888;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            color: #a65d70;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .precio {
+            font-size: 26px;
+            font-weight: bold;
+            color: #a57943;
+        }
+
+        .descripcion {
+            line-height: 1.7;
+        }
+
+        a {
+            color: #52734d;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #344e32;
+            text-decoration: underline;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 600px) {
+            .producto {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <a class="volver" th:href="@{/}">
+            ← Volver al catálogo
+        </a>
+
+        <div class="producto">
+
+            <div class="informacion">
+
+                <span class="categoria"
+                      th:text="${producto.categoria.nombre}">
+                </span>
+
+                <h1 th:text="${producto.nombre}"></h1>
+
+                <p class="precio"
+                   th:text="${#numbers.formatDecimal(producto.precio, 1, 2)} + ' €'">
+                </p>
+
+                <hr>
+
+                <p class="descripcion"
+                   th:text="${producto.descripcion}">
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
