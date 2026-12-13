@@ -72,6 +72,24 @@
             padding: 15px 16px;
             border-bottom: 1px solid #f1e7df;
             font-size: 16px;
+            vertical-align: middle;
+        }
+
+        .producto-info {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .producto-img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            background-color: white;
+            border-radius: 10px;
+            border: 1px solid #f1e7df;
+            padding: 4px;
+            flex-shrink: 0;
         }
 
         tr:nth-child(even) {
@@ -118,6 +136,11 @@
                 padding: 12px 8px;
                 font-size: 14px;
             }
+
+            .producto-img {
+                width: 48px;
+                height: 48px;
+            }
         }
     </style>
 </head>
@@ -142,6 +165,18 @@
                 </thead>
 
                 <tbody>
+                    <tr th:each="producto : ${productos}">
+                        <td>
+                            <div class="producto-info">
+                                <img class="producto-img"
+                                     th:if="${producto.imagen != null}"
+                                     th:src="@{'/images/' + ${producto.imagen}}"
+                                     th:alt="${producto.nombre}" />
+                                <span th:text="${producto.nombre}"></span>
+                            </div>
+                        </td>
+                        <td th:text="${#numbers.formatDecimal(producto.precio, 1, 2)} + ' €'"></td>
+                    </tr>
                         <tr th:each="producto : ${productos}">
                             <td>
                                 <a th:href="@{/productos/{id}(id=${producto.id})}"

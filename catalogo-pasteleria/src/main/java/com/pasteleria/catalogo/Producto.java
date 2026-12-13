@@ -6,16 +6,18 @@ public class Producto {
     private String nombre;
     private double precio;
     private Categoria categoria;
+    private String imagen;
     private String descripcion;
 
     public Producto() {
     }
 
-    public Producto(Long id, String nombre, double precio, Categoria categoria, String descripcion) {
+    public Producto(Long id, String nombre, double precio, Categoria categoria, String descripcion, String imagen) {
         this.id = id;
         this.nombre = nombre;
         this.precio = precio;
         this.categoria = categoria;
+        this.imagen = imagen;
         this.descripcion = descripcion;
     }
 
@@ -37,5 +39,9 @@ public class Producto {
 
     public String getDescripcion() {
         return descripcion;
+    }
+
+    public String getImagen() {
+        return imagen;
     }
 }
