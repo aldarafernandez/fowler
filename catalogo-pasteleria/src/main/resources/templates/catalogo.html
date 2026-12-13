@@ -177,14 +177,7 @@
                         </td>
                         <td th:text="${#numbers.formatDecimal(producto.precio, 1, 2)} + ' €'"></td>
                     </tr>
-                        <tr th:each="producto : ${productos}">
-                            <td>
-                                <a th:href="@{/productos/{id}(id=${producto.id})}"
-                                th:text="${producto.nombre}">
-                                </a>
-                            </td>
-                            <td th:text="${#numbers.formatDecimal(producto.precio, 1, 2)} + ' €'"></td>
-                        </tr>
+                    
                     </a>
                 </tbody>
             </table>
